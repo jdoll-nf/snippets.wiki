@@ -5,7 +5,7 @@
 ${remote#origin/} will remove the "origin/" prefix in Branch Name
 
 ### Delete all local Branches
-    for remote in `git branch -r `; do git branch -d ${remote#origin/} $remote; done
+    for remote in `git branch`; do git branch -d ${remote#origin/} $remote; done
 
 ## Reset all local commits to Origin State, i.e. in master Branch
     git reset --hard origin/master
